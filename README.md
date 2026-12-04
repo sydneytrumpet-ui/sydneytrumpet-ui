@@ -52,13 +52,13 @@ Tools
 ## 🚀Featured Projects
 
 - IT Helpdesk System: A platform for managing IT support tickets.
-- Languages: React, Node.js, PostgreSQL
+  Languages: React, Node.js, PostgreSQL
 
 - Student Productivity Planner: An application for managing academic tasks and deadlines.
-- Languages: React, TypeScript, PostgreSQL
+ Languages: React, TypeScript, PostgreSQL
 
 - Developer Portfolio: A website showcasing my development journey and projects.
-- Languages: React, Tailwind CSS
+  Languages: React, Tailwind CSS
 
 _More projects coming soon..._
 
